@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Poppins", sans-serif;
+  @apply bg-cover bg-no-repeat;
+background: radial-gradient(ellipse at top, #053b50, #176b87, #64ccc5);
+}
